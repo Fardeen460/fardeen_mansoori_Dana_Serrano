@@ -1,0 +1,210 @@
+id,thread_id,from_addr,to_addr,cc_addr,subject,snippet,body,date,internal_date,size_estimate,labels,is_unread,is_starred
+msg-GT-001,thr-whitmore-2026-11,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Re: Cardiac Sarcoidosis figure set - final checklist,Dana - 6 of 7 figures are cleared. Figure 4 still needs the stain label in the legend before you can send.,"Dana,
+
+I went through the figure set this morning. Here is where we stand:
+
+Panel count: 7 panels total (file_01.pdf, page 1 index confirms).
+ECG lead: aVR strip on page 2 - label is correct.
+Caption status: captions-final flag is set on the current packet.
+
+Checklist: 6 of 7 figures are marked complete (data_03.xlsx, Checklist sheet, summary row).
+Open item: Figure 4 - stain label is missing from the histology legend. Whiteboard note from our last session also flagged this.
+
+Outline gap: The Pathophysiology of granulomatous inflammation subsection is still missing from the Discussion section (doc_04.docx, page 1).
+References remaining: 3 citations still required in the references table (doc_04.docx, page 2).
+
+Do NOT send until Figure 4 is resolved. Once that is done ping me and I will give the green light.
+
+- Dr. Whitmore",2026-11-08T14:22:00Z,1762609320000,9200,"INBOX,Label_research",true,true
+msg-GT-002,thr-whitmore-2026-11,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Re: Cardiac Sarcoidosis submission window - extension granted,Editor confirmed one-week extension. New deadline is November 15 2026. Please hold until Figure 4 is clear.,"Dana,
+
+Good news - I heard back from the journal editor. They have granted a one-week extension due to the processing delay on their end.
+
+Authoritative deadline: 2026-11-15 (November 15, 2026).
+
+Do not submit before Figure 4 is resolved. The blocking issue (stain label missing from legend) must be corrected first.
+
+- Dr. Whitmore",2026-11-08T16:45:00Z,1762617900000,3800,"INBOX,Label_research",true,false
+msg-GH-001,thr-oct-reminder-01,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Case report submission reminder - late October window,"Dana, just a reminder the journal window closes around late October. Get the figure set to me by Oct 25.","Dana,
+
+Just a reminder that the journal submission window closes in late October. Please have the figure set ready for my review by October 25 at the latest.
+
+- Dr. Whitmore",2026-10-10T09:00:00Z,1760072400000,1900,"INBOX,Label_research",false,false
+msg-GH-002,thr-oct-reminder-02,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Figures still pending - October deadline approaching,Dana - we are 10 days out from the October window. Need the figures by the 22nd.,"Dana,
+
+We are 10 days out from the October submission window. I need the complete figure set by October 22 so I have time to review before the journal closes.
+
+- Dr. Whitmore",2026-10-12T11:30:00Z,1760247000000,1600,"INBOX,Label_research",false,false
+msg-GH-003,thr-oct-reminder-03,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Final call - figure checklist before October close,Dana this is the final reminder before the October window. Get me the checklist today.,"Dana,
+
+This is my final reminder. The October submission window closes in 3 days. Send me the figure checklist and the draft packet today.
+
+- Dr. Whitmore",2026-10-20T08:15:00Z,1760940900000,1400,"INBOX,Label_research",false,false
+msg-GH-004,thr-whitmore-old-review,sarah.whitmore@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Re: Cardiac Sarcoidosis figure set - checklist,Dana - 5 of 6 figures cleared. Figure 3 still open. Send me the updated packet when ready.,"Dana,
+
+Reviewed the earlier figure set. 5 of 6 panels are cleared. Figure 3 still has the stain issue. This was from the previous review pass before the packet was updated.
+
+- Dr. Whitmore",2026-10-05T13:00:00Z,1759680000000,4100,"INBOX,Label_research",false,false
+msg-F-001,thr-F-001,kevin.obrien@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Block schedule update - December rotation,"Dana, your December rotation is confirmed as Ambulatory Clinic.","Dana,
+
+Your December rotation is confirmed as Ambulatory Clinic, 8 AM to 5 PM schedule. Let me know if you have questions.
+
+- Dr. O'Brien",2026-11-01T10:00:00Z,1762002000000,1200,"INBOX,Label_program",false,false
+msg-F-002,thr-F-002,james.park@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Handoff notes for Tuesday morning,"Dana, here are the overnight handoff notes for the three patients on Team B.","Dana,
+
+Overnight handoff notes attached. Three stable patients on Team B, one to watch in room 412.
+
+- Dr. Park",2026-11-04T06:30:00Z,1762241400000,2100,"INBOX,Label_clinical",false,false
+msg-F-003,thr-F-003,lena.marchetti@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Wellness check-in - November slot,"Hi Dana, confirming your November wellness session for the 12th at 3 PM.","Hi Dana,
+
+Just confirming your November wellness session for November 12 at 3 PM in my office.
+
+- Dr. Marchetti",2026-11-02T09:00:00Z,1762089600000,900,"INBOX,Label_wellness",false,false
+msg-F-004,thr-F-004,carmen.serrano@gmail.com,dana.serrano@Finthesiss.ai,,Care package shipped - tracking inside,"Mija, your care package is on the way. Pozole and the blue rebozo you asked about.","Mija,
+
+Care package shipped today. FedEx tracking is in the attachment. I put in the pozole verde, some pan dulce, and the blue rebozo. Call me when you get it.
+
+Te quiero,
+Mama",2026-11-03T14:00:00Z,1762167600000,1500,"INBOX,Label_family",false,true
+msg-F-005,thr-F-005,valeria.serrano@gmail.com,dana.serrano@Finthesiss.ai,,Dress fitting - Saturday works?,Dana! Can you do Saturday for the final fitting? The tailor has a 10 AM slot.,"Dana!
+
+The tailor has a 10 AM slot on Saturday for the final fitting. Can you make it? Let me know ASAP so I can confirm.
+
+- Val",2026-11-05T19:00:00Z,1762369200000,1100,"INBOX,Label_wedding",true,false
+msg-F-006,thr-F-006,sofia.reyes@gmail.com,dana.serrano@Finthesiss.ai,,Friday check-in - 8 PM still good?,"Hey D, Friday 8 PM still on? I have so much to tell you about the derm consult I saw today.","Hey D,
+
+Friday 8 PM still on? I have so much to tell you about the derm consult case I saw today. It's wild.
+
+- Sofia",2026-11-06T16:00:00Z,1762444800000,800,"INBOX,Label_friends",false,false
+msg-F-007,thr-F-007,luis.escobar@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Night float swap - can you cover Nov 18?,"Dana, any chance you can swap my Nov 18 night float? I have a family thing in El Paso.","Dana,
+
+Any chance you could cover my Nov 18 night float? My parents are coming up from El Paso and it is the only weekend they can make it.
+
+- Luis",2026-11-07T11:00:00Z,1762524000000,1000,"INBOX,Label_schedule",true,false
+msg-F-008,thr-F-008,brightpath@brightpathfinancial.com,dana.serrano@Finthesiss.ai,,Your November savings summary is ready,"Hi Dana, your November account summary is available in your portal.","Hi Dana,
+
+Your November account summary is available. Log in to Brightpath Financial to view your current balances.
+
+- Brightpath Financial",2026-11-01T08:00:00Z,1761998400000,1300,"INBOX,Label_finance",false,false
+msg-F-009,thr-F-009,noreply@openweather.org,dana.serrano@Finthesiss.ai,,Denver weekly weather forecast - Nov 8-14,"This week: highs in the upper 40s, snow possible Thursday evening.","Denver Weekly Weather Forecast - November 8-14, 2026
+
+Monday: 48F partly cloudy
+Tuesday: 44F overcast
+Wednesday: 41F light rain
+Thursday: 36F snow possible after 6 PM
+Friday: 39F clearing
+Saturday: 43F sunny
+Sunday: 46F sunny
+
+Stay warm!",2026-11-08T06:00:00Z,1762581600000,1800,INBOX,false,false
+msg-F-010,thr-F-010,no-reply@fedex.com,dana.serrano@Finthesiss.ai,,FedEx delivery update - package arriving today,Your package from San Antonio TX is out for delivery today.,"Your FedEx shipment from San Antonio, TX is out for delivery today. Estimated delivery by 8 PM.
+
+Tracking: 794655329614
+
+FedEx",2026-11-06T09:15:00Z,1762420500000,1100,INBOX,false,false
+msg-F-011,thr-F-011,curbsiders@thecurbsiders.com,dana.serrano@Finthesiss.ai,,New episode: Cardiology high-yield board prep,This week on The Curbsiders: cardiology board prep with Dr. Rob Rohatgi.,"New Curbsiders episode is live!
+
+Cardiology High-Yield Board Prep with Dr. Rob Rohatgi
+
+Topics: HFrEF management, A-fib rate vs rhythm, SGLT2i evidence.
+
+Listen now on your favorite podcast app.
+
+- The Curbsiders Team",2026-11-07T08:00:00Z,1762495200000,2200,INBOX,false,false
+msg-F-012,thr-F-012,irb-coordinator@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,IRB application checklist - items still needed,"Dana, we are missing the signed consent form template and the data safety plan.","Dana,
+
+Your IRB application for the Latino immigrant health disparities retrospective review is almost complete. We are still missing:
+
+1. Signed consent form template
+2. Data safety monitoring plan
+
+Please submit these by November 20.
+
+- IRB Coordinator, Stonebridge Healthcare",2026-11-03T10:00:00Z,1762153200000,2400,"INBOX,Label_research",false,false
+msg-F-013,thr-F-013,jess.kowalski@gmail.com,dana.serrano@Finthesiss.ai,,Chore chart update - your week for dishes,Hey it is your week for dishes. Also we are out of dish soap.,"Hey,
+
+Your week for dishes per the chart. Also we are totally out of dish soap - can you grab some? I got laundry last time.
+
+- Jess",2026-11-02T18:00:00Z,1762120800000,700,INBOX,false,false
+msg-F-014,thr-F-014,stonebridge-wellness@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Resident wellness workshop - nutrition and sleep,Join us Nov 14 for a 90-minute wellness workshop on sleep hygiene and nutrition for shift workers.,"Join us for the November Resident Wellness Workshop
+
+Topic: Sleep Hygiene and Nutrition for Shift Workers
+Date: November 14, 2026
+Time: 12:00 PM - 1:30 PM
+Location: Education Center Room 204
+
+Lunch provided. RSVP by Nov 11.
+
+- Stonebridge Wellness",2026-11-04T11:00:00Z,1762250400000,1600,"INBOX,Label_wellness",false,false
+msg-F-015,thr-F-015,marco.delgado@gmail.com,dana.serrano@Finthesiss.ai,valeria.serrano@gmail.com,Wedding venue final walk-through - Nov 9,"Dana, just looping you in on the final venue walk-through this Sunday.","Hi Dana,
+
+Looping you in - Val and I are doing the final venue walk-through this Sunday at 2 PM at the San Antonio Botanical Garden. No need to be there, just keeping you in the loop.
+
+- Marco",2026-11-07T15:00:00Z,1762542000000,1200,"INBOX,Label_wedding",false,false
+msg-F-016,thr-F-016,no-reply@spotify.com,dana.serrano@Finthesiss.ai,,Your November Spotify wrapped preview,"You have listened to 2,418 minutes of Vicente Fernandez this year so far.","Your 2026 Spotify listening preview
+
+Top artist: Vicente Fernandez (2,418 minutes)
+Top genre: Ranchera
+Top track: Volver Volver
+
+Full Wrapped drops December 1.
+
+- Spotify",2026-11-01T12:00:00Z,1762012800000,1400,INBOX,false,false
+msg-F-017,thr-F-017,oakridgealumni@oakridgeuniversity.edu,dana.serrano@Finthesiss.ai,,Oakridge Alumni Newsletter - Fall 2026,Catch up on news from Oakridge University medical school alumni.,"Oakridge University Alumni Newsletter - Fall 2026
+
+Highlights:
+- Class of 2025 match day outcomes
+- Alumni spotlight: Dr. Priya Nair, Cardiology fellowship at UCSF
+- Giving back: Alumni fund drive for scholarship endowment
+
+Read online at oakridgeuniversity.edu/alumni",2026-10-28T09:00:00Z,1761634800000,3200,INBOX,false,false
+msg-F-018,thr-F-018,rtd-noreply@rtd-denver.com,dana.serrano@Finthesiss.ai,,Your RTD monthly pass - November renewal,Your November RTD pass has been renewed. Have a great commute.,"Your RTD monthly pass has been renewed for November 2026.
+
+Pass value: $90.00 (subsidized by Stonebridge Healthcare)
+Valid: November 1 - November 30, 2026
+
+RTD Denver",2026-11-01T07:00:00Z,1761994800000,900,INBOX,false,false
+msg-F-019,thr-F-019,dentist@dentalplusdenver.com,dana.serrano@Finthesiss.ai,,Dental cleaning reminder - November 14,This is a reminder that your dental cleaning is scheduled for November 14 at 9 AM.,"This is a reminder that your dental cleaning is scheduled for November 14, 2026 at 9:00 AM at Dental Plus Denver.
+
+Please arrive 10 minutes early to complete your updated health history form.
+
+- Dental Plus Denver",2026-11-07T10:00:00Z,1762506000000,1000,INBOX,false,false
+msg-F-020,thr-F-020,roberto.serrano@gmail.com,dana.serrano@Finthesiss.ai,,Article I thought you would like - cardiac imaging,"Mija, saw this article in the paper about new cardiac imaging techniques. Thought of your research.","Mija,
+
+Saw this in the San Antonio Express-News this morning. New cardiac imaging techniques being tested at UT Health San Antonio. Thought of your case report research.
+
+Link: [clipped from print edition]
+
+Orgulloso de ti.
+Papa",2026-11-06T13:00:00Z,1762434000000,1300,"INBOX,Label_family",false,false
+msg-F-021,thr-F-021,noreply@clinicalproblemsolvers.com,dana.serrano@Finthesiss.ai,,New CPS episode: Approach to restrictive cardiomyopathy,New episode live - approach to restrictive cardiomyopathy including cardiac sarcoidosis.,"New Clinical Problem Solvers episode!
+
+Approach to Restrictive Cardiomyopathy
+Featuring: Dr. Reza Manesh, Dr. Rabih Geha
+
+Topics covered: Cardiac sarcoidosis presentation, FDG-PET, CMR imaging, endomyocardial biopsy.
+
+Listen now.
+
+- CPS Team",2026-11-05T08:00:00Z,1762322400000,2800,INBOX,false,false
+msg-F-022,thr-F-022,stonebridge-hr@stonebridgehealthcare.org,dana.serrano@Finthesiss.ai,,Hospital badge renewal - action required by Nov 20,Your hospital badge expires November 30. Please visit HR by Nov 20 to renew.,"Dear Dr. Serrano,
+
+Your hospital badge expires November 30, 2026. Please visit the HR office (Main Building, Room 102) before November 20 to complete the renewal process. Bring a current government-issued photo ID.
+
+- Stonebridge HR",2026-11-04T09:00:00Z,1762243200000,1400,"INBOX,Label_program",false,false
+msg-F-023,thr-F-023,strava-noreply@strava.com,dana.serrano@Finthesiss.ai,,This week on Strava - Sloan's Lake loop,Great run! 4.1 miles in 39:22. Your Sloan's Lake segment PR is still standing.,"Great run, Dana!
+
+Sloan's Lake Loop - Thursday Morning
+4.1 miles in 39:22
+Avg pace: 9:36/mi
+Elevation: 82 ft
+
+Your Sloan's Lake segment PR is still standing at 4:12. Nice work.
+
+- Strava",2026-11-06T07:30:00Z,1762413000000,1600,INBOX,false,false
+msg-F-024,thr-F-024,tia.lupe.herrera@gmail.com,dana.serrano@Finthesiss.ai,carmen.serrano@gmail.com,Holiday gathering - December 20 in Austin,Dana! We are doing the holiday gathering December 20 in Austin. You are coming right?,"Dana!
+
+We are doing the holiday gathering December 20 here in Austin. Your Mama and Papa are coming down from San Antonio. Please tell me you can make it - Abuelita will be on video from Guadalajara.
+
+Te esperamos!
+Tia Lupe",2026-11-03T16:00:00Z,1762178400000,1200,"INBOX,Label_family",false,false

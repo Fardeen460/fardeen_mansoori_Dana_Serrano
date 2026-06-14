@@ -1,0 +1,11 @@
+id,file_id,type,role,email,display_name
+perm-GT-001,folder-casereport-current,user,writer,sarah.whitmore@stonebridgehealthcare.org,Dr. Sarah Whitmore
+perm-GT-002,folder-casereport-current,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano
+perm-F-001,folder-irb,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano
+perm-F-002,folder-irb,user,commenter,irb-coordinator@stonebridgehealthcare.org,IRB Coordinator
+perm-F-003,file-irb-draft,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano
+perm-F-004,file-irb-draft,user,writer,sarah.whitmore@stonebridgehealthcare.org,Dr. Sarah Whitmore
+perm-F-005,folder-res-notes,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano
+perm-F-006,file-figures-current,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano
+perm-F-007,file-figures-current,user,commenter,sarah.whitmore@stonebridgehealthcare.org,Dr. Sarah Whitmore
+perm-F-008,folder-root-dana,user,owner,dana.serrano@Finthesiss.ai,Dana Serrano

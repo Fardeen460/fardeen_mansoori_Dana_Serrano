@@ -1,0 +1,14 @@
+{
+  "user": {
+    "displayName": "Dana Serrano",
+    "emailAddress": "dana.serrano@Finthesiss.ai",
+    "permissionId": "perm-GT-002"
+  },
+  "storageQuota": {
+    "limit": "16106127360",
+    "usage": "8923401200",
+    "usageInDrive": "8100000000",
+    "usageInDriveTrash": "1156000"
+  },
+  "maxUploadSize": "5368709120"
+}

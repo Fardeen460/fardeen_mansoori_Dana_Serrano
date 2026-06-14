@@ -1,0 +1,13 @@
+invoice_id,invoice_number,type,contact_id,contact_name,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+i-xero-0001,INV-3101,ACCREC,cx-0001,Meridian Medical Supply,2026-10-01,2026-10-31,AUTHORISED,Exclusive,2400.00,240.00,2640.00,2640.00,0.00,USD,October supplies
+i-xero-0002,INV-3102,ACCREC,cx-0002,Pinnacle Diagnostics,2026-10-05,2026-11-04,PAID,Exclusive,5800.00,580.00,6380.00,0.00,6380.00,USD,Lab panel batch
+i-xero-0003,BILL-6001,ACCPAY,cx-0003,Northshore Printing,2026-10-08,2026-10-23,AUTHORISED,Exclusive,890.00,89.00,979.00,979.00,0.00,USD,Brochure print run
+i-xero-0004,INV-3103,ACCREC,cx-0004,Summit Software Solutions,2026-10-12,2026-11-11,DRAFT,Exclusive,12000.00,1200.00,13200.00,13200.00,0.00,USD,Q4 license renewal
+i-xero-0005,INV-3104,ACCREC,cx-0001,Meridian Medical Supply,2026-10-15,2026-11-14,SUBMITTED,Exclusive,1100.00,110.00,1210.00,1210.00,0.00,USD,Surgical supplies top-up
+i-xero-0006,BILL-6002,ACCPAY,cx-0005,Denver Courier Services,2026-10-18,2026-11-02,PAID,Exclusive,320.00,32.00,352.00,0.00,352.00,USD,October deliveries
+i-xero-0007,INV-3105,ACCREC,cx-0002,Pinnacle Diagnostics,2026-10-22,2026-11-21,AUTHORISED,Exclusive,4200.00,420.00,4620.00,4620.00,0.00,USD,Pathology panel October
+i-xero-0008,BILL-6003,ACCPAY,cx-0006,Rocky Mountain Catering,2026-10-25,2026-11-09,AUTHORISED,Exclusive,1450.00,145.00,1595.00,1595.00,0.00,USD,Staff event catering
+i-xero-0009,INV-3106,ACCREC,cx-0004,Summit Software Solutions,2026-10-28,2026-11-27,DRAFT,Exclusive,3500.00,350.00,3850.00,3850.00,0.00,USD,Implementation hours
+i-xero-0010,INV-3107,ACCREC,cx-0003,Northshore Printing,2026-11-01,2026-12-01,AUTHORISED,Exclusive,2200.00,220.00,2420.00,2420.00,0.00,USD,November flyer batch
+i-xero-0011,BILL-6004,ACCPAY,cx-0005,Denver Courier Services,2026-11-03,2026-11-18,DRAFT,Exclusive,410.00,41.00,451.00,451.00,0.00,USD,November deliveries
+i-xero-0012,INV-3108,ACCREC,cx-0007,Aspen Analytics Group,2026-11-05,2026-12-05,SUBMITTED,Exclusive,7800.00,780.00,8580.00,8580.00,0.00,USD,Q4 data analytics

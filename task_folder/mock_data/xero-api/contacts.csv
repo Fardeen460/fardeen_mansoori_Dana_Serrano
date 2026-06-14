@@ -1,0 +1,9 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+cx-0001,Meridian Medical Supply,Patricia,Okonkwo,ap@meridianmedsupply.com,true,false,ACTIVE,MMS-001
+cx-0002,Pinnacle Diagnostics,Robert,Tanaka,billing@pinnacledx.com,true,false,ACTIVE,PIN-002
+cx-0003,Northshore Printing,Guadalupe,Reyes,orders@northshoreprint.com,false,true,ACTIVE,NSP-003
+cx-0004,Summit Software Solutions,David,Krishnamurthy,contracts@summitsw.com,true,false,ACTIVE,SSS-004
+cx-0005,Denver Courier Services,Maria,Gallagher,invoices@denvercourier.com,false,true,ACTIVE,DCS-005
+cx-0006,Rocky Mountain Catering,James,Fitzgerald,events@rockymtncatering.com,false,true,ACTIVE,RMC-006
+cx-0007,Aspen Analytics Group,Yuki,Narayanan,finance@aspenanalytics.com,true,false,ACTIVE,AAG-007
+cx-0008,High Plains Biotech,Sandra,Whitfield,ar@highplainsbio.com,true,false,ARCHIVED,HPB-008

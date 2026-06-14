@@ -1,0 +1,16 @@
+ts,channel_id,user_id,text,thread_ts,reply_count,reactions
+1762500000.000100,C-MED-GEN,U-LUIS,Anyone catch the CPS episode on restrictive cardiomyopathy? Really good breakdown.,,2,
+1762500200.000200,C-MED-GEN,U-DANA,Yes! Great board prep resource. Added it to the shared study list.,1762500000.000100,0,+1:U-LUIS
+1762510000.000300,C-RES-GEN,U-JESS,Anyone know if the cafeteria is doing the Thanksgiving menu early this year?,,1,
+1762510200.000400,C-RES-GEN,U-LUIS,I heard November 20 they are doing a preview menu.,1762510000.000300,0,turkey:U-JESS
+1762520000.000500,C-WELLNESS,U-MARCHETTI,Reminder: November wellness workshop on sleep and nutrition is November 14 at noon. RSVP in the link below.,,0,
+1762530000.000600,C-MED-GEN,U-PARK,Team B handoff notes are in the shared folder for anyone who needs them.,,0,
+1762540000.000700,C-RES-GEN,U-DANA,Night float schedule for December drops next week. Cross your fingers everyone.,,3,
+1762540200.000800,C-RES-GEN,U-LUIS,Praying for ambulatory clinic. My back cannot take another ICU block.,1762540000.000700,0,pray:U-DANA
+1762550000.000900,C-ADMIN,U-OBRIEN,All PGY-2s: badge renewals due by November 20. HR office Room 102.,,0,
+1762560000.001000,C-MED-GEN,U-DANA,Finished the Sloan's Lake 4-mile loop before call this morning. Highly recommend.,,1,"fire:U-JESS,fire:U-LUIS"
+1762560200.001100,C-MED-GEN,U-JESS,How are you functioning on 5 hours of sleep and still running 4 miles.,1762560000.001000,0,
+1762570000.001200,C-WELLNESS,U-MARCHETTI,Sleep hygiene reminder: if you are consistently under 6 hours please reach out for a session.,,0,
+1762580000.001300,C-RES-GEN,U-LUIS,Shoutout to Dana for the Curbsiders playlist in the break room. Very healing.,,0,heart:U-DANA
+1762590000.001400,C-ADMIN,U-OBRIEN,IRB ethics training certificates needed from all residents by December 1. Check your email.,,0,
+1762600000.001500,C-MED-GEN,U-PARK,Good case on team today - atypical chest pain workup in a young woman. Everyone think through the differential before rounds tomorrow.,,2,

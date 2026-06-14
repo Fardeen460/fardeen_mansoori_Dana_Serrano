@@ -1,0 +1,7 @@
+id,name,is_private,is_archived,topic,purpose,creator,created,num_members
+C-MED-GEN,medicine-general,false,false,General internal medicine residency discussion,Team B and broader medicine department channel,U-OBRIEN,1750000000,24
+C-RES-GEN,residents-general,false,false,All residents - social and logistics,Cross-department resident coordination and social,U-OBRIEN,1750000100,62
+C-WELLNESS,wellness,false,false,Wellness resources and session announcements,Program wellness resources,U-MARCHETTI,1750000200,68
+C-ADMIN,program-admin,false,false,Administrative announcements from Dr. O'Brien,Official program administration channel,U-OBRIEN,1750000300,70
+C-IRB,irb-research,false,false,IRB submissions and research updates,Research administration coordination,U-ADMIN,1750000400,15
+G-LEADS,resident-leads,true,false,Senior resident coordination,Private channel for PGY-3 senior residents,U-PARK,1750000500,8
